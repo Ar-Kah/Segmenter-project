@@ -9,3 +9,6 @@ student_package_webp
 .venv/
 *.pth
 *.pth
+/Segmenter-project-oskar-version-2/
+*.zip
+/submission_trufor_forensic.csv
